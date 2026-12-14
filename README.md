@@ -131,10 +131,9 @@ PLAN.md / BACKLOG.md / PROGRESS.md   Design plan, audit backlog, progress log
 
 ## Screenshots
 
-<!-- TODO: add screenshots here, e.g. docs/screenshot-home.png (390×844),
-     docs/screenshot-quick-add.png, docs/screenshot-reports.png -->
-
-_Screenshots coming soon — Home, Quick Add, Planning, and Reports._
+| Home | Quick Add | Planning | Reports |
+|---|---|---|---|
+| ![Home](screenshots/home.png) | ![Quick Add](screenshots/quick-add.png) | ![Planning](screenshots/planning.png) | ![Reports](screenshots/reports.png) |
 
 ## Known Limitations
 
