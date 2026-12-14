@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+playwright-report/
+test-results/
+.playwright-mcp/
+# Local backups / exports — never commit personal financial data
+mizan-backup-*.json
+mizan-*.csv
