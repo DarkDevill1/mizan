@@ -131,9 +131,23 @@ PLAN.md / BACKLOG.md / PROGRESS.md   Design plan, audit backlog, progress log
 
 ## Screenshots
 
-| Home | Quick Add | Planning | Reports |
-|---|---|---|---|
-| ![Home](screenshots/home.png) | ![Quick Add](screenshots/quick-add.png) | ![Planning](screenshots/planning.png) | ![Reports](screenshots/reports.png) |
+Real screens from the app on a phone-sized viewport, using the built-in sample data.
+
+**Home** — total balance, this month's income and spending, accounts, and budget watch.
+
+![Mizan home screen](screenshots/home.png)
+
+**Quick Add** — the fast entry sheet: calculator keypad, frequent-category pills, account picker, and the amount already typed.
+
+![Mizan Quick Add sheet](screenshots/quick-add.png)
+
+**Plan** — budgets with remaining amount and safe daily pace, plus goals, bills, and debts in one place.
+
+![Mizan planning screen](screenshots/planning.png)
+
+**Reports** — monthly income, expenses, net saved and savings rate, with the spending-by-category breakdown.
+
+![Mizan reports screen](screenshots/reports.png)
 
 ## Known Limitations
 
